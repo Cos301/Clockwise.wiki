@@ -69,7 +69,7 @@ This is the Demo Recordings section.
 
 | Member | Links | Profile |
 |:-:|-|-|
-| Francois Smith <br> <img src="https://img.shields.io/badge/GitHub-100000" width="150"/> <br> u19314486| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
+| Francois Smith <br> <img src="https://drive.google.com/file/d/1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1/view?usp=share_link" width="150"/> <br> u19314486| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
 | Jason Dutton <br> <img src="https://drive.google.com/uc?export=view&id=11c8uhchgVf46JUwNFV3I0qd3SAmF1b5T" width="150"/> <br> u21477452|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
 | Wilco van Wyk <br> <img src="https://drive.google.com/uc?export=view&id=11c8uhchgVf46JUwNFV3I0qd3SAmF1b5T" width="150"/> <br> u21457396|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/AmickeC) | Data Engineer  |
 | Jesse Naidoo <br> <img src="https://drive.google.com/uc?export=view&id=11c8uhchgVf46JUwNFV3I0qd3SAmF1b5T" width="150"/> <br> u21433102|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Tester |
