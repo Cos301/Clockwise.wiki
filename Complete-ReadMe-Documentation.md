@@ -24,12 +24,12 @@ This is the Demo Recordings section.
 
 ## Demo Slides
 
-[Group 5 - Demo 1](https://drive.google.com/file/d/1FKsy_R4RIoeR1oO3RT6Yj55qIAX5hOyYxRttVo5MxfQ/view?usp=sharing)
+[Progress Review 1](https://docs.google.com/presentation/d/1QG9vmVXM3L79H30vZMvUktcMNSu1jAP8B2fQ5j3gwAc/edit?usp=share_link)
 
 ## Documentation
 
 ### Software Requirements Specification
-- [SRS V1](https://drive.google.com/file/d/1gL0WTK0do-4rd5aAksWKBgLubJkmgd_C/view?usp=sharing)
+- [SRS V1](https://drive.google.com/file/d/1vEA1K-b2w3KIILJcL9sU2MMZN4OWSDIm/view?usp=share_link)
 
 ### Architecture Document
 - [Example link to Google Drive item](insert-link-here)
@@ -67,7 +67,7 @@ This is the Demo Recordings section.
 
 ### Members
 
-| Member | Links | Profile |
+| Member | Links | Team Role |
 |:-:|-|-|
 | Francois Smith <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u19314486| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
 | Jason Dutton <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21477452|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
