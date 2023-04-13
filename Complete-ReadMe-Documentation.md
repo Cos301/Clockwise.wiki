@@ -54,7 +54,7 @@ This is the Demo Recordings section.
 
 ## Project Management
 
-- [Project Code Board](https://github.com/users/dylankapnias-uni/projects/2)
+- [Project Code Board](https://github.com/orgs/Cos301/projects/1/views/1)
 - [Project Document Board](https://github.com/users/dylankapnias-uni/projects/1)
 - [CI/CD - Github Actions](https://github.com/dylankapnias-uni/miniproject-2023-grp5/actions)
 
