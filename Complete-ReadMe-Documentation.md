@@ -12,7 +12,7 @@
 
 ## Project Description
 
-Timeless is a dating application that utilizes a unique "time gifting" system to encourage more meaningful and intentional communication between users. Users are given a limited amount of "time" to spend on sending and receiving messages, creating a sense of value and urgency around each interaction. The app also incorporates location-based matching algorithms, advanced security measures, and a range of engaging features to enhance the overall user experience. Overall, Timeless aims to foster genuine connections and promote a more intentional approach to online dating.
+Clockwise is a new social media application that uses time as a social currency and focuses on promoting using time wisely. Our goal is to create a worthwhile social media application for a mobile viewport. By worthwhile we mean that the content is of a high quality and users are rewarded for being active and mindless scrolling is frowned upon.
 
 ## Project Day
 
