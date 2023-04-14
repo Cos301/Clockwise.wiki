@@ -1,1 +1,1 @@
-[Read Me](https://github.com/Cos301/Clockwise/wiki/ReadMe-Documentation)
+[Home](https://github.com/Cos301/Clockwise/wiki) | [Read Me](https://github.com/Cos301/Clockwise/wiki/ReadMe-Documentation)
