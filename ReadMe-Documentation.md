@@ -68,7 +68,7 @@ This is the Demo Recordings section.
 
 ### Members
 
-| Member | Photo | Links | Team Role |
+| Member | Links | Team Role |
 |:-:|-|-|
 | Francois Smith <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u19314486| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
 | Jason Dutton <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21477452|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
