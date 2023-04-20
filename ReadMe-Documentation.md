@@ -3,7 +3,6 @@
 ## Table of Contents
 
 - [Project Description](#project-description)
-- [Project Day](#project-day)
 - [Demo Recordings](#demo-recordings)
 - [Demo Slides](#demo-slides)
 - [Documentation](#documentation)
@@ -29,8 +28,9 @@ This is the Demo Recordings section.
 ## Documentation
 
 ### Software Requirements Specification
-- [SRS V1](https://drive.google.com/file/d/1vEA1K-b2w3KIILJcL9sU2MMZN4OWSDIm/view?usp=share_link)
-- [SRS V2]()
+- [Requirements gathering + Business Analysis](https://drive.google.com/file/d/1vEA1K-b2w3KIILJcL9sU2MMZN4OWSDIm/view?usp=share_link)
+- [SRS]()
+- [SRS]()
 
 
 ### Architecture Document
@@ -51,9 +51,6 @@ This is the Demo Recordings section.
 ### Testing Policy
 - [Example link to Google Drive item](insert-link-here)
 
-### Research and Development
-- [Example link to Google Drive item](insert-link-here)
-
 ## Project Management
 
 - [Project Board](https://github.com/orgs/Cos301/projects/1/views/1)
@@ -70,6 +67,8 @@ This is the Demo Recordings section.
 
 | Member | Links | Team Role |
 |:-:|-|-|
+| Latasha Friend <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21526053|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Project Manager  |
+| Munashe Mashonganyika <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u19077450|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Business Analyst  |
 | Francois Smith <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u19314486| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
 | Jason Dutton <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21477452|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
 | Wilco van Wyk <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21457396|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/AmickeC) | Data Engineer  |
@@ -79,6 +78,5 @@ This is the Demo Recordings section.
 | Jaco Malan <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u20416076| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Services Engineer  |
 | Jake Weatherhead <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u04929552|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Data Engineer  |
 | Thomas Isebeck <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u20446332| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | UI Engineer  |
-| Latasha Friend <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21526053|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Project Manager  |
 | Jonel Albuquerque <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21598267|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | UI Engineer  |
-| Munashe Mashonganyika <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u19077450|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Business Analyst  |
+
