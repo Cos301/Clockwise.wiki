@@ -29,7 +29,7 @@ This is the Demo Recordings section.
 
 ### Software Requirements Specification
 - [Requirements gathering + Business Analysis](https://drive.google.com/file/d/1vEA1K-b2w3KIILJcL9sU2MMZN4OWSDIm/view?usp=share_link)
-- [SRS]()
+- [Business Model]()
 - [SRS]()
 
 
@@ -69,14 +69,16 @@ This is the Demo Recordings section.
 |:-:|-|-|
 | Latasha Friend <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21526053|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Project Manager  |
 | Munashe Mashonganyika <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u19077450|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Business Analyst  |
+| Sovaria Naidu <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u20450207| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Designer  |
+| Thomas Isebeck <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u20446332| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | UI Engineer  |
+| Jonel Albuquerque <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21598267|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | UI Engineer  |
 | Francois Smith <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u19314486| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
 | Jason Dutton <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21477452|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Integration Engineer  |
 | Wilco van Wyk <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21457396|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/AmickeC) | Data Engineer  |
-| Jesse Naidoo <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21433102|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Tester |
-| Sovaria Naidu <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u20450207| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Designer  |
-| Theodor le Roux <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u04525087|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | DevOps |
-| Jaco Malan <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u20416076| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Services Engineer  |
 | Jake Weatherhead <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u04929552|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Data Engineer  |
-| Thomas Isebeck <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u20446332| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | UI Engineer  |
-| Jonel Albuquerque <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21598267|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | UI Engineer  |
+| Jaco Malan <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u20416076| [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Services Engineer  |
+| Jesse Naidoo <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u21433102|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | Tester |
+| Theodor le Roux <br> <img src="https://drive.google.com/uc?export=view&id=1fngt0iDQnV5nYv1Txsd9wRaXs3GpRqZ1" width="150"/> <br> u04525087|[![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](--) | DevOps |
+
+
 
