@@ -3,8 +3,7 @@
 ## Table of Contents
 
 - [Project Description](#project-description)
-- [Demo Recordings](#demo-recordings)
-- [Demo Slides](#demo-slides)
+- [Review Presentation](#demo-slides)
 - [Documentation](#documentation)
 - [Project Management](#project-management)
 - [Team](#team)
@@ -13,15 +12,7 @@
 
 Clockwise is a new social media application that uses time as a social currency and focuses on promoting using time wisely. Our goal is to create a worthwhile social media application for a mobile viewport. By worthwhile we mean that the content is of a high quality and users are rewarded for being active and mindless scrolling is frowned upon.
 
-## Project Day
-
-This is the Project Day section.
-
-## Demo Recordings
-
-This is the Demo Recordings section.
-
-## Demo Slides
+## Review Presentation
 
 [Progress Review 1](https://docs.google.com/presentation/d/1QG9vmVXM3L79H30vZMvUktcMNSu1jAP8B2fQ5j3gwAc/edit?usp=share_link)
 
@@ -33,7 +24,7 @@ This is the Demo Recordings section.
 - [SRS]()
 
 
-### Architecture Document
+### UI & Architecture Documentation
 - [Example link to Google Drive item](insert-link-here)
 
 ### Code Standards
@@ -48,7 +39,7 @@ This is the Demo Recordings section.
 ### Deployment Diagram
 - [Example link to Google Drive item](insert-link-here)
 
-### Testing Policy
+### Testing and Implementation Documentation
 - [Example link to Google Drive item](insert-link-here)
 
 ## Project Management
