@@ -25,27 +25,24 @@ Clockwise is a new social media application that uses time as a social currency 
 
 
 ### UI & Architecture Documentation
-- [Example link to Google Drive item](insert-link-here)
+- [UI & Architecture](insert-link-here)
 
 ### Database Documentation
-- [Example link to Google Drive item](insert-link-here)
+- [Database](insert-link-here)
 
 ### Design Documentation
-- [Example link to Google Drive item](insert-link-here)
-
-### Technical Installation Manual
-- [Example link to Google Drive item](insert-link-here)
+- [Design](insert-link-here)
 
 ### Deployment Diagram
 - [Example link to Google Drive item](insert-link-here)
 
 ### Testing and Implementation Documentation
-- [Example link to Google Drive item](insert-link-here)
+- [Testing](insert-link-here)
 
 ## Project Management
 
-- [Project Board](https://github.com/orgs/Cos301/projects/1/views/1)
-- [CI/CD - Github Actions](https://github.com/dylankapnias-uni/miniproject-2023-grp5/actions)
+- [Project Board]()
+- [CI/CD - Github Actions]()
 
 ## Team
 
