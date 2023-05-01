@@ -35,18 +35,17 @@ Clockwise is a new social media application that uses time as a social currency 
 
 
 ### UI & Architecture Documentation
-- [UI & Architecture](insert-link-here)
+- [UI & Architecture](https://drive.google.com/file/d/1qKBT8znbrrfvPJpzbZytL3HbYolQbiJX/view?usp=share_link)
 
 ### Database Documentation
-- [Database](insert-link-here)
+- [Database](https://drive.google.com/file/d/1yf0qCoqWif2S70KGAagFx1D90G4J7kLx/view?usp=share_link)
 
 ### Design Documentation
-- [Design](insert-link-here)
+- [Design](https://drive.google.com/file/d/1fNp9dtqquFp_t5V5QaPBN3Dyh-JSgjBQ/view?usp=share_link)
 
 ### Testing and Implementation Documentation
-- [Integration](insert-link-here)
-- [Services](insert-link-here)
-- [Testing](insert-link-here)
+- [Integration & Services](insert-link-here)
+- [Testing](https://drive.google.com/file/d/1ULbZ9v-mtWYM4y6ESfFgHIv7eRs3cJ7w/view?usp=share_link)
 
 ## Project Management
 
