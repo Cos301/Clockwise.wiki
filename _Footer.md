@@ -1,1 +1,1 @@
-[Home](https://github.com/Cos301/Clockwise/wiki) | [Documentation](https://github.com/Cos301/Clockwise/wiki/Documentation) | [User Manual](https://github.com/Cos301/Clockwise/wiki/UserManual)
+[Home](https://github.com/Cos301/Clockwise/wiki) | [Documentation](https://github.com/Cos301/Clockwise/wiki/Documentation) | [User Manual](https://github.com/Cos301/Clockwise/wiki/User-Manual)
