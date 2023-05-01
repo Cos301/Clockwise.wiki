@@ -24,7 +24,7 @@ Clockwise is a new social media application that uses time as a social currency 
 ## Demo Slides and Video
 
 - [Grad Portal 4 Demo 1 video]()
-- [Grad Portal 4 Demo 1 slides]()
+- [Grad Portal 4 Demo 1 slides](https://docs.google.com/presentation/d/1miXsW8AhK1hRmS1-TAJ-NEMhOxVgzXeUPHZqkoHncEU/edit?usp=share_link)
 
 ## Documentation
 
