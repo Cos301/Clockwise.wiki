@@ -29,7 +29,7 @@ Clockwise is a new social media application that uses time as a social currency 
 ## Documentation
 
 ### Software Requirements Specification
-- [Requirements gathering + Business Analysis](https://drive.google.com/file/d/1vEA1K-b2w3KIILJcL9sU2MMZN4OWSDIm/view?usp=share_link)
+
 - [Business Model]()
 - [SRS](https://drive.google.com/file/d/1_WFad1CsOLhhXy1W5TtscMe6zsnkNpVR/view?usp=share_link)
 
