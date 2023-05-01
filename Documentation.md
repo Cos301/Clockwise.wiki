@@ -1,5 +1,10 @@
 <h1 align="center">Clockwise </h1>
 
+>
+![Logo Attempt](https://user-images.githubusercontent.com/104761039/227773537-81289af4-d864-4444-9cc7-a9c155b3970a.png)
+# **Clockwise**
+> _it's about time..._ 
+
 ## Table of Contents
 
 - [Project Description](#project-description)
