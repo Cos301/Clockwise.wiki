@@ -18,8 +18,8 @@ Clockwise is a new social media application that uses time as a social currency 
 
 ## Demo Slides and Video
 
-[Demo video]()
-[Demo slides]()
+- [Demo video]()
+- [Demo slides]()
 
 ## Documentation
 
