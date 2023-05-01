@@ -1,1 +1,1 @@
-- [Clockwise User Manual]()
+- [Clockwise User Manual](https://drive.google.com/file/d/1Rny6QL0DZD9i0vfOLYbJzARrRFhNXN87/view?usp=share_link)
